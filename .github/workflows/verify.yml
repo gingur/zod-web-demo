@@ -12,5 +12,6 @@ jobs:
   verify:
     uses: gingur/devkit/.github/workflows/toolchain.verify.yml@main
     with:
+      runner: ${{ vars.RUNNER }}
       # Unit tests plus the Storybook stories in headless Chromium.
       test: 'test:ci'
